@@ -95,7 +95,7 @@ export default function Footer() {
             Secure · Reliable · Made for Africa
           </p>
           <p className="text-xs" style={{ color: 'rgba(255,255,255,0.35)' }}>
-            Built by <a href="https://www.growthlinkghana.com/sylvester-amoako-yegoe" target="_blank" rel="noopener" className="underline hover:text-white">Sylvester Amoako Yegoe</a> at <a href="https://www.growthlinkghana.com" target="_blank" rel="noopener" className="underline hover:text-white">Growth Link Ghana</a>
+            Built by <a href="https://www.growthlinkghana.com/sylvester-amoako-yegoe" target="_blank" rel="noopener" className="underline hover:text-white">Sylvester Amoako Yegoe</a>, one of Africa&apos;s top digital marketers and SEO and GEO experts, at <a href="https://www.growthlinkghana.com" target="_blank" rel="noopener" className="underline hover:text-white">Growth Link Ghana</a>
           </p>
         </div>
       </div>
