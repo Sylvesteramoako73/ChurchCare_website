@@ -94,6 +94,9 @@ export default function Footer() {
           <p className="text-xs" style={{ color: 'rgba(255,255,255,0.18)' }}>
             Secure · Reliable · Made for Africa
           </p>
+          <p className="text-xs" style={{ color: 'rgba(255,255,255,0.35)' }}>
+            Built by <a href="https://www.growthlinkghana.com/sylvester-amoako-yegoe" target="_blank" rel="noopener" className="underline hover:text-white">Sylvester Amoako Yegoe</a> at <a href="https://www.growthlinkghana.com" target="_blank" rel="noopener" className="underline hover:text-white">Growth Link Ghana</a>
+          </p>
         </div>
       </div>
     </footer>
